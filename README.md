@@ -23,10 +23,6 @@
 <br/><br/>
 <img src="https://img.shields.io/badge/SQL-1f2a44?style=for-the-badge&logo=sqlite&logoColor=c9a227" alt="SQL"/>
 
-</div>
-
-## 🐍 Змейка по моим коммитам
-
 <div align="center">
 
 <picture>
